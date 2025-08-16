@@ -1,0 +1,21 @@
+{
+  "name": "Yellow Pages",
+  "version": "1.0.0",
+  "description": "YellowPages App",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "install:all": "concurrently \"npm install --prefix client\" \"npm install --prefix server\"",
+    "start": "concurrently \"npm start --prefix client\" \"npm start --prefix server\"",
+    "build": "concurrently \"npm run build --prefix client\" \"npm run build --prefix server\""
+  },
+  "dependencies": {
+    "concurrently": "^9.0.1"
+  },
+  "author": "Flavio Rocha",
+  "license": "ISC",
+  "devDependencies": {
+  }
+}
